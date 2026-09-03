@@ -1,0 +1,480 @@
+[
+  {
+    "id": 451,
+    "english": "Good morning",
+    "idoma": "Nma ochi",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 452,
+    "english": "How are you?",
+    "idoma": "Agbehii?",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Abo le?"
+  },
+  {
+    "id": 453,
+    "english": "I am alright",
+    "idoma": "Mgbehi",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 454,
+    "english": "Good afternoon",
+    "idoma": "Nma eno",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 455,
+    "english": "How is the day?",
+    "idoma": "Iche be?",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 456,
+    "english": "Good evening",
+    "idoma": "Nma one",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 457,
+    "english": "Good night",
+    "idoma": "Nmo gb'ochi",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 458,
+    "english": "Welcome",
+    "idoma": "Ahinya o'wa",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ainya Owa"
+  },
+  {
+    "id": 459,
+    "english": "Thank you",
+    "idoma": "Ahinya",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 460,
+    "english": "Have you arrived?",
+    "idoma": "Agaa ee?",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 461,
+    "english": "How was your journey?",
+    "idoma": "Iyawu kuo be?",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 462,
+    "english": "Safe journey",
+    "idoma": "Owe ko gbu o",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 463,
+    "english": "Greet your people",
+    "idoma": "Hokonu t'ache k'oluo",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 464,
+    "english": "Okay, I will",
+    "idoma": "Olohi, Nge h'okonu tua",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 465,
+    "english": "Goodbye",
+    "idoma": "Nmoo",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 466,
+    "english": "Yes",
+    "idoma": "Eee",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 467,
+    "english": "No",
+    "idoma": "Ehee",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 468,
+    "english": "What is your name?",
+    "idoma": "Odi Wie Iye Kwo",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 469,
+    "english": "Are you doing well?",
+    "idoma": "A Yo Lohi",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 470,
+    "english": "Are you doing OK?",
+    "idoma": "Aa Yo Ya Lohi?",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 471,
+    "english": "I am doing well",
+    "idoma": "Nyo Lohi",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 472,
+    "english": "I am OK",
+    "idoma": "Mgbe Hii",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 473,
+    "english": "Not bad",
+    "idoma": "Obo Bin",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 474,
+    "english": "How is your child?",
+    "idoma": "Oyi Kwo Be",
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 475,
+    "english": "How is your father?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 476,
+    "english": "How is your mother?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 477,
+    "english": "How is your brother?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 478,
+    "english": "How is your sister?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 479,
+    "english": "Where are you from?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 480,
+    "english": "My name is...",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 481,
+    "english": "Please",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 482,
+    "english": "You are welcome",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 483,
+    "english": "Excuse me",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 484,
+    "english": "I am sorry",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 485,
+    "english": "Come here",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 486,
+    "english": "Go there",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 487,
+    "english": "Wait for me",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 488,
+    "english": "Come with me",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 489,
+    "english": "Let's go",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 490,
+    "english": "What happened?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 491,
+    "english": "Are you hungry?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 492,
+    "english": "I am hungry",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 493,
+    "english": "I am tired",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 494,
+    "english": "I understand",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 495,
+    "english": "I don't understand",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 496,
+    "english": "Do you speak English?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 497,
+    "english": "I need help",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 498,
+    "english": "What is this?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 499,
+    "english": "How much is it?",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 500,
+    "english": "See you tomorrow",
+    "idoma": null,
+    "category": "everyday_phrases",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]
