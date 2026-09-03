@@ -1,0 +1,479 @@
+[
+  {
+    "id": 401,
+    "english": "big",
+    "idoma": "Ogbe",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 402,
+    "english": "white",
+    "idoma": "Ɔnehe",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 403,
+    "english": "fast",
+    "idoma": "Fyia",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 404,
+    "english": "short",
+    "idoma": "Ɔnye",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 405,
+    "english": "good",
+    "idoma": "Ɔhɔi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 406,
+    "english": "evil",
+    "idoma": "Bobi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 407,
+    "english": "cold",
+    "idoma": "Lobo",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 408,
+    "english": "wicked",
+    "idoma": "Bobi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 409,
+    "english": "tall",
+    "idoma": "Fiyéntélé",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 410,
+    "english": "tall and huge",
+    "idoma": "Gọóóm",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 411,
+    "english": "extremely tall",
+    "idoma": "Finéfiné",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 412,
+    "english": "wide",
+    "idoma": "Kpaátaá",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 413,
+    "english": "long",
+    "idoma": "Gbóŋgọó",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 414,
+    "english": "hard",
+    "idoma": "Káʦi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 415,
+    "english": "quiet",
+    "idoma": "ʦiii",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 416,
+    "english": "still",
+    "idoma": "Hiiiɱ",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 417,
+    "english": "noisy",
+    "idoma": "Yágáyága",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 418,
+    "english": "short and smart",
+    "idoma": "Plékété",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 419,
+    "english": "sweet",
+    "idoma": "Liigii",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 420,
+    "english": "extremely sweet",
+    "idoma": "Liigii",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 421,
+    "english": "fat",
+    "idoma": "Jọkwu",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 422,
+    "english": "black",
+    "idoma": "Tobi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 423,
+    "english": "large",
+    "idoma": "Nehi",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 424,
+    "english": "white",
+    "idoma": "Nehe",
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ɔnehe"
+  },
+  {
+    "id": 425,
+    "english": "beautiful",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 426,
+    "english": "ugly",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 427,
+    "english": "small",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 428,
+    "english": "young",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 429,
+    "english": "old",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 430,
+    "english": "new",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 431,
+    "english": "strong",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 432,
+    "english": "weak",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 433,
+    "english": "clean",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 434,
+    "english": "dirty",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 435,
+    "english": "hot",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 436,
+    "english": "dry",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 437,
+    "english": "wet",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 438,
+    "english": "heavy",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 439,
+    "english": "light",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 440,
+    "english": "rich",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 441,
+    "english": "poor",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 442,
+    "english": "happy",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 443,
+    "english": "sad",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 444,
+    "english": "angry",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 445,
+    "english": "kind",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 446,
+    "english": "bad",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 447,
+    "english": "clever",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 448,
+    "english": "difficult",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 449,
+    "english": "easy",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "adjective",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 450,
+    "english": "beautiful person",
+    "idoma": null,
+    "category": "descriptions",
+    "type": "phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]

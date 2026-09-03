@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "english": "Good morning",
+    "idoma": "Nma ochi",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 2,
+    "english": "How are you?",
+    "idoma": "Agbehii?",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 3,
+    "english": "I am alright",
+    "idoma": "Mgbehi",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 4,
+    "english": "Good afternoon",
+    "idoma": "Nma eno",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 5,
+    "english": "How is the day?",
+    "idoma": "Iche be?",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 6,
+    "english": "Good evening",
+    "idoma": "Nma one",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 7,
+    "english": "Good night",
+    "idoma": "Nmo gb’ochi",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 8,
+    "english": "Welcome",
+    "idoma": "Ahinya o’wa",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 9,
+    "english": "Thank you",
+    "idoma": "Ahinya",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 10,
+    "english": "Have you arrived?",
+    "idoma": "Agaa ee?",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 11,
+    "english": "How was your journey?",
+    "idoma": "Iyawu kuo be?",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 12,
+    "english": "Safe journey",
+    "idoma": "Owe ko gbu o",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 13,
+    "english": "Greet your people",
+    "idoma": "Hokonu t’ache k’oluo",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 14,
+    "english": "Okay, I will",
+    "idoma": "Olohi, Nge h’okonu tua",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 15,
+    "english": "Goodbye",
+    "idoma": "Nmoo",
+    "category": "greetings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 16,
+    "english": "Yes",
+    "idoma": "Eee",
+    "category": "basic",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 17,
+    "english": "No",
+    "idoma": "Ehee",
+    "category": "basic",
+    "dialect": "general",
+    "verified": true
+  }
+]

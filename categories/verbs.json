@@ -1,0 +1,454 @@
+[
+  {
+    "id": 151,
+    "english": "come",
+    "idoma": "wa",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 152,
+    "english": "go",
+    "idoma": "nyɔ",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 153,
+    "english": "sleep",
+    "idoma": "adangba",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "alaa"
+  },
+  {
+    "id": 154,
+    "english": "walk",
+    "idoma": "yawu",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 155,
+    "english": "play",
+    "idoma": "hija",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 156,
+    "english": "kill",
+    "idoma": "nmo",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 157,
+    "english": "cultivate",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 158,
+    "english": "farm",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 159,
+    "english": "eat",
+    "idoma": "le",
+    "category": "verbs",
+    "type": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 160,
+    "english": "be",
+    "idoma": "anu",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 161,
+    "english": "was",
+    "idoma": "anu niyɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 162,
+    "english": "are",
+    "idoma": "awa",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 163,
+    "english": "were",
+    "idoma": "awa ni tete yɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 164,
+    "english": "come here",
+    "idoma": "wa",
+    "category": "verbs",
+    "type": "movement_phrase",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 165,
+    "english": "go",
+    "idoma": "nyɔ",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 166,
+    "english": "walk",
+    "idoma": "yawu",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 167,
+    "english": "play",
+    "idoma": "hija",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 168,
+    "english": "sleep",
+    "idoma": "alaa",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "adangba"
+  },
+  {
+    "id": 169,
+    "english": "eat",
+    "idoma": "le",
+    "category": "verbs",
+    "type": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 170,
+    "english": "farm",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 171,
+    "english": "cultivate",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 172,
+    "english": "kill",
+    "idoma": "nmo",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 173,
+    "english": "come (variant)",
+    "idoma": "waa",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 174,
+    "english": "go (variant)",
+    "idoma": "nyɔ",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 175,
+    "english": "sleep (variant)",
+    "idoma": "adangba",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 176,
+    "english": "walk (variant)",
+    "idoma": "yawu",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 177,
+    "english": "play (variant)",
+    "idoma": "hija",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 178,
+    "english": "eat (variant)",
+    "idoma": "le",
+    "category": "verbs",
+    "type": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 179,
+    "english": "farm (variant)",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 180,
+    "english": "kill (variant)",
+    "idoma": "nmo",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 181,
+    "english": "be (singular)",
+    "idoma": "anu",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 182,
+    "english": "be (plural)",
+    "idoma": "awa",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 183,
+    "english": "was",
+    "idoma": "anu niyɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 184,
+    "english": "were",
+    "idoma": "awa ni tete yɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 185,
+    "english": "come",
+    "idoma": "wa",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 186,
+    "english": "go",
+    "idoma": "nyɔ",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 187,
+    "english": "sleep",
+    "idoma": "adangba",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 188,
+    "english": "walk",
+    "idoma": "yawu",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 189,
+    "english": "play",
+    "idoma": "hija",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 190,
+    "english": "eat",
+    "idoma": "le",
+    "category": "verbs",
+    "type": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 191,
+    "english": "farm",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 192,
+    "english": "cultivate",
+    "idoma": "hi",
+    "category": "verbs",
+    "type": "agriculture",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 193,
+    "english": "kill",
+    "idoma": "nmo",
+    "category": "verbs",
+    "type": "action",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 194,
+    "english": "be",
+    "idoma": "anu",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 195,
+    "english": "are",
+    "idoma": "awa",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 196,
+    "english": "was",
+    "idoma": "anu niyɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 197,
+    "english": "were",
+    "idoma": "awa ni tete yɔ",
+    "category": "verbs",
+    "type": "auxiliary",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 198,
+    "english": "come",
+    "idoma": "wa",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 199,
+    "english": "go",
+    "idoma": "nyɔ",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 200,
+    "english": "walk",
+    "idoma": "yawu",
+    "category": "verbs",
+    "type": "movement",
+    "dialect": "general",
+    "verified": true
+  }
+]

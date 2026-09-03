@@ -1,0 +1,227 @@
+[
+  {
+    "id": 51,
+    "english": "father",
+    "idoma": "A'da",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 52,
+    "english": "my father",
+    "idoma": "A'dam",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 53,
+    "english": "mother",
+    "idoma": "Ene'um",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 54,
+    "english": "my mother",
+    "idoma": "Enem",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 55,
+    "english": "brother",
+    "idoma": "Oine",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 56,
+    "english": "sister",
+    "idoma": "Oine",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 57,
+    "english": "sibling",
+    "idoma": "Oine",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 58,
+    "english": "my brother",
+    "idoma": "Oinem",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 59,
+    "english": "my sister",
+    "idoma": "Oinem",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 60,
+    "english": "my sibling",
+    "idoma": "Oinem",
+    "category": "family",
+    "type": "sibling",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 61,
+    "english": "my siblings",
+    "idoma": "Ainem",
+    "category": "family",
+    "type": "siblings",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 62,
+    "english": "child",
+    "idoma": "Oyi",
+    "category": "family",
+    "type": "child",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 63,
+    "english": "wife",
+    "idoma": "Onya",
+    "category": "family",
+    "type": "spouse",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 64,
+    "english": "husband",
+    "idoma": "Oba",
+    "category": "family",
+    "type": "spouse",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 65,
+    "english": "groom",
+    "idoma": "Oba",
+    "category": "family",
+    "type": "spouse",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 66,
+    "english": "twin",
+    "idoma": "Aplle",
+    "category": "family",
+    "type": "birth",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 67,
+    "english": "twins",
+    "idoma": "Aplle",
+    "category": "family",
+    "type": "birth",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 68,
+    "english": "in-law",
+    "idoma": "Ohili",
+    "category": "family",
+    "type": "relationship",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 69,
+    "english": "elder",
+    "idoma": "Onyakwuoche",
+    "category": "family",
+    "type": "elder",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 70,
+    "english": "his/her father",
+    "idoma": "Adanu",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 71,
+    "english": "his/her mother",
+    "idoma": "Enenu",
+    "category": "family",
+    "type": "parent",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 72,
+    "english": "give birth to a child",
+    "idoma": "M'oyi",
+    "category": "family",
+    "type": "birth",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 73,
+    "english": "sublineage",
+    "idoma": "Ipooma",
+    "category": "family",
+    "type": "lineage",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 74,
+    "english": "family",
+    "idoma": "Acōlé",
+    "category": "family",
+    "type": "general",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 75,
+    "english": "people",
+    "idoma": "Ache",
+    "category": "family",
+    "type": "people",
+    "dialect": "general",
+    "verified": true
+  }
+]

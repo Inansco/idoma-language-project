@@ -1,0 +1,229 @@
+[
+  {
+    "id": 76,
+    "english": "one",
+    "idoma": "Eye",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 77,
+    "english": "two",
+    "idoma": "Epa",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 78,
+    "english": "three",
+    "idoma": "Eta",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 79,
+    "english": "four",
+    "idoma": "Ene",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 80,
+    "english": "five",
+    "idoma": "Eho",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Elo"
+  },
+  {
+    "id": 81,
+    "english": "six",
+    "idoma": "Ehili",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Eli"
+  },
+  {
+    "id": 82,
+    "english": "seven",
+    "idoma": "Ahapa",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 83,
+    "english": "eight",
+    "idoma": "Ahata",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 84,
+    "english": "nine",
+    "idoma": "Ahane",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 85,
+    "english": "ten",
+    "idoma": "Igwo",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 86,
+    "english": "eleven",
+    "idoma": "Igwole",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 87,
+    "english": "twelve",
+    "idoma": "Igwepa",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 88,
+    "english": "thirteen",
+    "idoma": "Igweta",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 89,
+    "english": "fourteen",
+    "idoma": "Igwene",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 90,
+    "english": "fifteen",
+    "idoma": "Igweho",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 91,
+    "english": "sixteen",
+    "idoma": "Igweri",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 92,
+    "english": "seventeen",
+    "idoma": "Igwahapa",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 93,
+    "english": "eighteen",
+    "idoma": "Igwahata",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 94,
+    "english": "nineteen",
+    "idoma": "Igwahane",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 95,
+    "english": "twenty",
+    "idoma": "Ofu",
+    "category": "numbers",
+    "type": "cardinal",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 96,
+    "english": "twenty-one",
+    "idoma": "Ofucheye",
+    "category": "numbers",
+    "type": "compound",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 97,
+    "english": "twenty-two",
+    "idoma": "Ofuchepa",
+    "category": "numbers",
+    "type": "compound",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 98,
+    "english": "twenty-three",
+    "idoma": "Ofucheta",
+    "category": "numbers",
+    "type": "compound",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 99,
+    "english": "twenty-four",
+    "idoma": "Ofuchene",
+    "category": "numbers",
+    "type": "compound",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 100,
+    "english": "twenty-five",
+    "idoma": "Ofucheho",
+    "category": "numbers",
+    "type": "compound",
+    "dialect": "general",
+    "verified": true
+  }
+]

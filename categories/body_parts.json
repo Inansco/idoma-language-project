@@ -1,0 +1,460 @@
+[
+  {
+    "id": 101,
+    "english": "head",
+    "idoma": "Eyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Efu"
+  },
+  {
+    "id": 102,
+    "english": "hair",
+    "idoma": "Inyileyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Inyirefu"
+  },
+  {
+    "id": 103,
+    "english": "forehead",
+    "idoma": "Udobu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 104,
+    "english": "ear",
+    "idoma": "Aho",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 105,
+    "english": "eye",
+    "idoma": "Eyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 106,
+    "english": "nose",
+    "idoma": "Enwu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 107,
+    "english": "eyelid",
+    "idoma": "Akpan’kpeyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 108,
+    "english": "eyelashes",
+    "idoma": "Onw’eyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 109,
+    "english": "mouth",
+    "idoma": "Okonu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 110,
+    "english": "lips",
+    "idoma": "Akpan’kpokonu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 111,
+    "english": "teeth",
+    "idoma": "Ayinu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 112,
+    "english": "tongue",
+    "idoma": "Igbilenyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 113,
+    "english": "jaw",
+    "idoma": "Agba",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 114,
+    "english": "cheek",
+    "idoma": "Awa",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 115,
+    "english": "eyebrow",
+    "idoma": "Och’eyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 116,
+    "english": "neck",
+    "idoma": "Oko",
+    "category": "body_parts",
+    "type": "upper_body",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 117,
+    "english": "shoulder",
+    "idoma": "Eyichabo",
+    "category": "body_parts",
+    "type": "upper_body",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Efuchabo"
+  },
+  {
+    "id": 118,
+    "english": "elbow",
+    "idoma": "Okeknabo",
+    "category": "body_parts",
+    "type": "arm",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 119,
+    "english": "back",
+    "idoma": "Igbihi",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Igbisi"
+  },
+  {
+    "id": 120,
+    "english": "chest",
+    "idoma": "Otu",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 121,
+    "english": "breast",
+    "idoma": "Ame",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 122,
+    "english": "stomach",
+    "idoma": "Ipu",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ifu"
+  },
+  {
+    "id": 123,
+    "english": "waist",
+    "idoma": "Ohi",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Osi"
+  },
+  {
+    "id": 124,
+    "english": "abdomen",
+    "idoma": "Udo",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 125,
+    "english": "armpit",
+    "idoma": "Acha",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 126,
+    "english": "wrist",
+    "idoma": "Ok’abo",
+    "category": "body_parts",
+    "type": "arm",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 127,
+    "english": "palm",
+    "idoma": "Ip’abo",
+    "category": "body_parts",
+    "type": "hand",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "If’abo"
+  },
+  {
+    "id": 128,
+    "english": "fingers",
+    "idoma": "Aga",
+    "category": "body_parts",
+    "type": "hand",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 129,
+    "english": "fingernails",
+    "idoma": "Unwaga",
+    "category": "body_parts",
+    "type": "hand",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 130,
+    "english": "thumb",
+    "idoma": "Ochukpodu",
+    "category": "body_parts",
+    "type": "hand",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 131,
+    "english": "thigh",
+    "idoma": "Atakwu",
+    "category": "body_parts",
+    "type": "leg",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 132,
+    "english": "knee",
+    "idoma": "Okwukwu",
+    "category": "body_parts",
+    "type": "leg",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 133,
+    "english": "leg",
+    "idoma": "Ikpo",
+    "category": "body_parts",
+    "type": "leg",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 134,
+    "english": "ankle",
+    "idoma": "Ikpal’Ikpo",
+    "category": "body_parts",
+    "type": "leg",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ikpar’Ikpo"
+  },
+  {
+    "id": 135,
+    "english": "foot",
+    "idoma": "Oti’Ikpo",
+    "category": "body_parts",
+    "type": "foot",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 136,
+    "english": "sole of the foot",
+    "idoma": "Ip’abo",
+    "category": "body_parts",
+    "type": "foot",
+    "dialect": "general",
+    "verified": false
+  },
+  {
+    "id": 137,
+    "english": "toenail",
+    "idoma": "Unwaga",
+    "category": "body_parts",
+    "type": "foot",
+    "dialect": "general",
+    "verified": false
+  },
+  {
+    "id": 138,
+    "english": "arm",
+    "idoma": "Isha’abo",
+    "category": "body_parts",
+    "type": "arm",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 139,
+    "english": "hand",
+    "idoma": "Ortabor",
+    "category": "body_parts",
+    "type": "hand",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 140,
+    "english": "forearm",
+    "idoma": "Oka’abo",
+    "category": "body_parts",
+    "type": "arm",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 141,
+    "english": "calf",
+    "idoma": "Ojoh",
+    "category": "body_parts",
+    "type": "leg",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 142,
+    "english": "umbilicus",
+    "idoma": "Udlo",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 143,
+    "english": "groin",
+    "idoma": "Ohi",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 144,
+    "english": "chin",
+    "idoma": "Agbah",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 145,
+    "english": "bosom",
+    "idoma": "Aame",
+    "category": "body_parts",
+    "type": "torso",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 146,
+    "english": "eye (Edumoga)",
+    "idoma": "Ikpilehyi",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 147,
+    "english": "ear (Edumoga)",
+    "idoma": "Alor",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 148,
+    "english": "mouth (Edumoga)",
+    "idoma": "Okonu",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 149,
+    "english": "foot (Edumoga)",
+    "idoma": "Ikpobajeh",
+    "category": "body_parts",
+    "type": "foot",
+    "dialect": "Edumoga",
+    "verified": true
+  },
+  {
+    "id": 150,
+    "english": "cheek (Edumoga)",
+    "idoma": "Aagah",
+    "category": "body_parts",
+    "type": "head",
+    "dialect": "Edumoga",
+    "verified": true
+  }
+]

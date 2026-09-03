@@ -1,0 +1,495 @@
+[
+  {
+    "id": 301,
+    "english": "sun",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 302,
+    "english": "moon",
+    "idoma": "oyá",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 303,
+    "english": "star",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 304,
+    "english": "sky",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 305,
+    "english": "cloud",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 306,
+    "english": "rain",
+    "idoma": "Owo",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 307,
+    "english": "wind",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 308,
+    "english": "water",
+    "idoma": "Ennkpo",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Enyi"
+  },
+  {
+    "id": 309,
+    "english": "river",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 310,
+    "english": "stream",
+    "idoma": "Ọkpá",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 311,
+    "english": "lake",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 312,
+    "english": "sea",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 313,
+    "english": "ocean",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 314,
+    "english": "forest",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 315,
+    "english": "bush",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 316,
+    "english": "tree",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 317,
+    "english": "grass",
+    "idoma": "ēkpò",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 318,
+    "english": "vine",
+    "idoma": "ɔ́kpɔ́tɔ́t̪kwù",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 319,
+    "english": "leaf",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 320,
+    "english": "flower",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 321,
+    "english": "root",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 322,
+    "english": "seed",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 323,
+    "english": "thorn",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 324,
+    "english": "soil",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 325,
+    "english": "earth",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 326,
+    "english": "sand",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 327,
+    "english": "mud",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 328,
+    "english": "dust",
+    "idoma": "ɔ́ɡbùdù",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "pile of dirt"
+  },
+  {
+    "id": 329,
+    "english": "stone",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 330,
+    "english": "rock",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 331,
+    "english": "fire",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 332,
+    "english": "smoke",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 333,
+    "english": "ash",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 334,
+    "english": "thunder",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 335,
+    "english": "lightning",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 336,
+    "english": "rainbow",
+    "idoma": "ɔŋáɟi",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 337,
+    "english": "hail",
+    "idoma": "ŋ́má",
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 338,
+    "english": "morning",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 339,
+    "english": "day",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 340,
+    "english": "night",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 341,
+    "english": "hill",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 342,
+    "english": "mountain",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 343,
+    "english": "valley",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 344,
+    "english": "island",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 345,
+    "english": "shore",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 346,
+    "english": "bank of a river",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 347,
+    "english": "rainwater",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 348,
+    "english": "shade",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 349,
+    "english": "weather",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 350,
+    "english": "nature",
+    "idoma": null,
+    "category": "nature",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]

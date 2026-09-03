@@ -1,0 +1,490 @@
+[
+  {
+    "id": 351,
+    "english": "house",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 352,
+    "english": "room",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 353,
+    "english": "door",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 354,
+    "english": "window",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 355,
+    "english": "wall",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 356,
+    "english": "roof",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 357,
+    "english": "chair",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 358,
+    "english": "table",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 359,
+    "english": "bed",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 360,
+    "english": "mat",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 361,
+    "english": "pot",
+    "idoma": "ɛ̀tɛ́",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 362,
+    "english": "large pot",
+    "idoma": "áŋmɔ̀",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 363,
+    "english": "calabash",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 364,
+    "english": "large calabash",
+    "idoma": "ákpɛ́tɛ́t̪",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 365,
+    "english": "hammer",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 366,
+    "english": "hammer stone",
+    "idoma": "íkpúkpū",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 367,
+    "english": "axe",
+    "idoma": "àɡa",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 368,
+    "english": "wheel",
+    "idoma": "àka",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 369,
+    "english": "bicycle wheel",
+    "idoma": "àkɛ̄ɛ̀glɛ̀",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 370,
+    "english": "bridge",
+    "idoma": "àkpà",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 371,
+    "english": "rubber",
+    "idoma": "ítū",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 372,
+    "english": "cap",
+    "idoma": "ɔ̀kpú",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 373,
+    "english": "bell",
+    "idoma": "áma",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 374,
+    "english": "spear grass",
+    "idoma": "ɛ̀pɛ̄",
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 375,
+    "english": "knife",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 376,
+    "english": "spoon",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 377,
+    "english": "plate",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 378,
+    "english": "cup",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 379,
+    "english": "bottle",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 380,
+    "english": "basket",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 381,
+    "english": "bag",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 382,
+    "english": "rope",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 383,
+    "english": "stick",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 384,
+    "english": "broom",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 385,
+    "english": "lamp",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 386,
+    "english": "candle",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 387,
+    "english": "book",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 388,
+    "english": "pen",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 389,
+    "english": "paper",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 390,
+    "english": "bag/basket",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 391,
+    "english": "clothes",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 392,
+    "english": "shoe",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 393,
+    "english": "hat",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 394,
+    "english": "belt",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 395,
+    "english": "necklace",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 396,
+    "english": "ring",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 397,
+    "english": "phone",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 398,
+    "english": "radio",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 399,
+    "english": "car",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 400,
+    "english": "bicycle",
+    "idoma": null,
+    "category": "objects",
+    "type": "noun",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]

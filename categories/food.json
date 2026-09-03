@@ -1,0 +1,441 @@
+[
+  {
+    "id": 201,
+    "english": "food",
+    "idoma": "Odre",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Odle"
+  },
+  {
+    "id": 202,
+    "english": "meat",
+    "idoma": "Ebe",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 203,
+    "english": "beans",
+    "idoma": "Eje",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 204,
+    "english": "salt",
+    "idoma": "Oma",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 205,
+    "english": "cocoyam",
+    "idoma": "Agbáhá",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 206,
+    "english": "plantain",
+    "idoma": "Agbɔ",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 207,
+    "english": "pawpaw",
+    "idoma": "Apɛ",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 208,
+    "english": "pineapple",
+    "idoma": "Ɛgɛdɛ",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 209,
+    "english": "kola nut",
+    "idoma": "Ɛŋmɛ",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 210,
+    "english": "yam seed",
+    "idoma": "Útīhī",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 211,
+    "english": "variety of yam",
+    "idoma": "Itódɛ̀bɛ́",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 212,
+    "english": "yam",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 213,
+    "english": "rice",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 214,
+    "english": "cassava",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 215,
+    "english": "maize",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 216,
+    "english": "groundnut",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 217,
+    "english": "fish",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 218,
+    "english": "chicken",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 219,
+    "english": "egg",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 220,
+    "english": "banana",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 221,
+    "english": "orange",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 222,
+    "english": "pepper",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 223,
+    "english": "palm oil",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 224,
+    "english": "palm fruit",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 225,
+    "english": "soup",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 226,
+    "english": "okra",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 227,
+    "english": "egusi",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 228,
+    "english": "ogbono",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 229,
+    "english": "okoho soup",
+    "idoma": "Óhor okoho",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ólor okoho"
+  },
+  {
+    "id": 230,
+    "english": "fresh okra soup",
+    "idoma": "Ólor igbidu",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ikpoho"
+  },
+  {
+    "id": 231,
+    "english": "dried okra soup",
+    "idoma": "Óhor ijangada",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ólor ijangada"
+  },
+  {
+    "id": 232,
+    "english": "ogbono soup",
+    "idoma": "Óhor upi",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ólor upi"
+  },
+  {
+    "id": 233,
+    "english": "egusi soup",
+    "idoma": "Óhor obobo",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Ólor obobo"
+  },
+  {
+    "id": 234,
+    "english": "pounded yam",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 235,
+    "english": "eba",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 236,
+    "english": "amala",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 237,
+    "english": "rice fufu",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 238,
+    "english": "jollof rice",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 239,
+    "english": "rice and stew",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 240,
+    "english": "palm wine",
+    "idoma": "Emu",
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 241,
+    "english": "drink",
+    "idoma": "Gwa",
+    "category": "food",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 242,
+    "english": "eat",
+    "idoma": "Le",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "alternative": "Re"
+  },
+  {
+    "id": 243,
+    "english": "food ingredient",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 244,
+    "english": "fruit",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 245,
+    "english": "vegetable",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 246,
+    "english": "meal",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 247,
+    "english": "cooked food",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 248,
+    "english": "stew",
+    "idoma": "Ustew",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "status": "needs_verification"
+  },
+  {
+    "id": 249,
+    "english": "snack",
+    "idoma": "Apkawa",
+    "category": "food",
+    "dialect": "general",
+    "verified": true,
+    "status": "needs_verification"
+  },
+  {
+    "id": 250,
+    "english": "delicacy",
+    "idoma": null,
+    "category": "food",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]
