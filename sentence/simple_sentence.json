@@ -1,0 +1,88 @@
+{
+  "phase": "1B",
+  "section": "simple_sentences",
+  "dialect": "general",
+  "sentences": [
+    {
+      "id": 1,
+      "english": "I am alright.",
+      "idoma": "Mgbehi",
+      "pattern": "fixed_expression",
+      "verified": true,
+      "status": "verified"
+    },
+    {
+      "id": 2,
+      "english": "How are you?",
+      "idoma": "A gbɛ hii?",
+      "pattern": "question",
+      "verified": true,
+      "status": "verified"
+    },
+    {
+      "id": 3,
+      "english": "You came.",
+      "idoma": "A teepu.",
+      "pattern": "subject + verb",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma Word List 1962"
+    },
+    {
+      "id": 4,
+      "english": "He came.",
+      "idoma": "O wa.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 5,
+      "english": "He went.",
+      "idoma": "O nyɔ.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 6,
+      "english": "He sleeps.",
+      "idoma": "O adangba.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 7,
+      "english": "He walks.",
+      "idoma": "O yawu.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 8,
+      "english": "He plays.",
+      "idoma": "O hija.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 9,
+      "english": "He eats.",
+      "idoma": "O le.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 10,
+      "english": "He farms.",
+      "idoma": "O hi.",
+      "pattern": "subject + verb",
+      "verified": false,
+      "status": "needs_verification"
+    }
+  ]
+}

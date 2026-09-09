@@ -1,0 +1,148 @@
+{
+  "phase": "1B",
+  "section": "commands",
+  "dialect": "general",
+  "sentences": [
+    {
+      "id": 51,
+      "english": "Wait for me.",
+      "idoma": "Gbei gu m",
+      "type": "command",
+      "pattern": "verb + object",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma grammar research"
+    },
+    {
+      "id": 52,
+      "english": "Come here.",
+      "idoma": "Webe ne",
+      "type": "command",
+      "pattern": "verb + location",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma grammar research"
+    },
+    {
+      "id": 53,
+      "english": "Please sit down.",
+      "idoma": "Nma ya je",
+      "type": "polite_command",
+      "pattern": "politeness + verb",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma grammar research"
+    },
+    {
+      "id": 54,
+      "english": "Come.",
+      "idoma": "Wāà",
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification",
+      "source": "Idoma AI dictionary",
+      "notes": "Imperative form reported by a secondary online source; requires confirmation from a native-speaker/academic source."
+    },
+    {
+      "id": 55,
+      "english": "Go.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 56,
+      "english": "Eat.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 57,
+      "english": "Drink.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 58,
+      "english": "Sit down.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 59,
+      "english": "Stand up.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 60,
+      "english": "Listen.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 61,
+      "english": "Look.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 62,
+      "english": "Wait.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 63,
+      "english": "Come with me.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb + accompaniment",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 64,
+      "english": "Go there.",
+      "idoma": null,
+      "type": "command",
+      "pattern": "verb + location",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 65,
+      "english": "Don't come in the morning.",
+      "idoma": "Ā wā ọ̄cọ̄ọ̄cīń.",
+      "type": "negative_command",
+      "pattern": "negative + verb + time",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma word list"
+    }
+  ]
+}

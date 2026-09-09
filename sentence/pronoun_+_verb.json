@@ -1,0 +1,72 @@
+{
+  "phase": "1B",
+  "section": "pronoun_plus_verb",
+  "dialect": "general",
+  "sentences": [
+    {
+      "id": 11,
+      "english": "I came.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 12,
+      "english": "I went.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 13,
+      "english": "I eat.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 14,
+      "english": "You came.",
+      "idoma": "A teepu.",
+      "pattern": "pronoun + verb",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma Word List 1962"
+    },
+    {
+      "id": 15,
+      "english": "He came.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 16,
+      "english": "He understands.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 17,
+      "english": "We came.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 18,
+      "english": "They came.",
+      "idoma": null,
+      "pattern": "pronoun + verb",
+      "verified": false,
+      "status": "needs_verification"
+    }
+  ]
+}

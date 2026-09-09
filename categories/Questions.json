@@ -1,0 +1,495 @@
+[
+  {
+    "id": 601,
+    "english": "who",
+    "idoma": "ɔ nye",
+    "category": "questions",
+    "type": "interrogative_pronoun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 602,
+    "english": "what",
+    "idoma": "ɔji",
+    "category": "questions",
+    "type": "interrogative_pronoun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 603,
+    "english": "which",
+    "idoma": "ɔnyaa",
+    "category": "questions",
+    "type": "interrogative_pronoun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 604,
+    "english": "whose",
+    "idoma": "agɔ nye",
+    "category": "questions",
+    "type": "interrogative_pronoun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 605,
+    "english": "whom",
+    "idoma": "anu",
+    "category": "questions",
+    "type": "interrogative_pronoun",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 606,
+    "english": "where",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_adverb",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 607,
+    "english": "when",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_adverb",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 608,
+    "english": "why",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_adverb",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 609,
+    "english": "how",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_adverb",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 610,
+    "english": "how much",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 611,
+    "english": "how many",
+    "idoma": null,
+    "category": "questions",
+    "type": "interrogative_phrase",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 612,
+    "english": "what is this?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 613,
+    "english": "what is that?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 614,
+    "english": "who is he?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 615,
+    "english": "who is she?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 616,
+    "english": "who are you?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 617,
+    "english": "what is your name?",
+    "idoma": "Odi wie iye kwo?",
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": true,
+    "source": "Learn Idoma Language"
+  },
+  {
+    "id": 618,
+    "english": "how are you?",
+    "idoma": "Agbehii?",
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 619,
+    "english": "are you okay?",
+    "idoma": "Aa yo ya lohi?",
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 620,
+    "english": "are you doing well?",
+    "idoma": "A yo lohi?",
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 621,
+    "english": "where are you from?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 622,
+    "english": "where did he come from?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_sentence_verification",
+    "notes": "UCLA records an Idoma sentence with this English meaning."
+  },
+  {
+    "id": 623,
+    "english": "where do you live?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 624,
+    "english": "where are you going?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 625,
+    "english": "where is he?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 626,
+    "english": "where is she?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 627,
+    "english": "where is it?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 628,
+    "english": "when are you coming?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 629,
+    "english": "when did he come?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 630,
+    "english": "when will you go?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 631,
+    "english": "why did you go?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 632,
+    "english": "why are you here?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 633,
+    "english": "how did you do it?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 634,
+    "english": "how do you know?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 635,
+    "english": "what are you doing?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_sentence_verification",
+    "notes": "Idoma grammar research provides an example equivalent to 'What are you eating?'"
+  },
+  {
+    "id": 636,
+    "english": "what are you eating?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_sentence_verification"
+  },
+  {
+    "id": 637,
+    "english": "what did you say?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 638,
+    "english": "what happened?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 639,
+    "english": "which one?",
+    "idoma": "ɔnyaa",
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": true
+  },
+  {
+    "id": 640,
+    "english": "which one is yours?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 641,
+    "english": "whose is this?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 642,
+    "english": "who did this?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 643,
+    "english": "who came?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 644,
+    "english": "who is coming?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 645,
+    "english": "who are they?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 646,
+    "english": "what do you want?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 647,
+    "english": "what do you need?",
+    "idoma": null,
+    "category": "questions",
+    "type": "question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 648,
+    "english": "do you understand?",
+    "idoma": null,
+    "category": "questions",
+    "type": "yes_no_question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 649,
+    "english": "do you speak English?",
+    "idoma": null,
+    "category": "questions",
+    "type": "yes_no_question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  },
+  {
+    "id": 650,
+    "english": "do you speak Idoma?",
+    "idoma": null,
+    "category": "questions",
+    "type": "yes_no_question",
+    "dialect": "general",
+    "verified": false,
+    "status": "needs_verification"
+  }
+]

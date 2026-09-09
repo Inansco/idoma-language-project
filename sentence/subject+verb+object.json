@@ -1,0 +1,110 @@
+{
+  "phase": "1B",
+  "section": "subject_verb_object",
+  "dialect": "general",
+  "pattern": "Subject + Verb + Object",
+  "sentences": [
+    {
+      "id": 19,
+      "english": "I saw a bird.",
+      "idoma": "ǹ mí gbán ͻ̀.",
+      "type": "simple_sentence",
+      "pattern": "SVO",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research"
+    },
+    {
+      "id": 20,
+      "english": "Titi reads the book.",
+      "idoma": "Títí hái je ͻ́kpá.",
+      "type": "simple_sentence",
+      "pattern": "SVO",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research"
+    },
+    {
+      "id": 21,
+      "english": "He understands the Akpoto of Oturkpo.",
+      "idoma": "ó páàkpɔ̀tɔ̀ kóòtùkpó",
+      "type": "simple_sentence",
+      "pattern": "SVO",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma word list"
+    },
+    {
+      "id": 22,
+      "english": "He beat me.",
+      "idoma": "ó ŋmúm̀ ìjē",
+      "type": "simple_sentence",
+      "pattern": "SVO",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma word list"
+    },
+    {
+      "id": 23,
+      "english": "She kept the book on the table.",
+      "idoma": "ͻ́ l ͻ̀kpá gunu bie c ὲ í gútébúlù",
+      "type": "simple_sentence",
+      "pattern": "SVO + location",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research"
+    },
+    {
+      "id": 24,
+      "english": "I bought cloth at the market.",
+      "idoma": "ń l ɔ pá lá ŋmì píhi",
+      "type": "simple_sentence",
+      "pattern": "SVO + location",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research"
+    },
+    {
+      "id": 25,
+      "english": "They bought two clay pots.",
+      "idoma": "Uwa la ehi k’ ome epa.",
+      "type": "simple_sentence",
+      "pattern": "SVO",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma sentence research"
+    },
+    {
+      "id": 26,
+      "english": "I read a book.",
+      "idoma": "Ń l ͻ̀kpá jé",
+      "type": "simple_sentence",
+      "pattern": "SOV",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research",
+      "notes": "This example demonstrates that Idoma can place the object before the verb."
+    },
+    {
+      "id": 27,
+      "english": "Titi read a book.",
+      "idoma": "Titi jé l ͻ̀kpá",
+      "type": "simple_sentence",
+      "pattern": "SOV",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma syntax research",
+      "notes": "Included to demonstrate variation in constituent order."
+    },
+    {
+      "id": 28,
+      "english": "I bought a chair.",
+      "idoma": "N l ɔ ka oyaje laa",
+      "type": "simple_sentence",
+      "pattern": "SOV",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma grammar research"
+    }
+  ]
+}

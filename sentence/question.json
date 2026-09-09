@@ -1,0 +1,217 @@
+{
+  "phase": "1B",
+  "section": "questions",
+  "dialect": "general",
+  "sentences": [
+    {
+      "id": 29,
+      "english": "How are you?",
+      "idoma": "à ɡbɛ̀ hìì?",
+      "type": "question",
+      "question_type": "how",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma word list"
+    },
+    {
+      "id": 30,
+      "english": "What?",
+      "idoma": "ɔ̀jí",
+      "type": "question_word",
+      "question_type": "what",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma pronoun/question-word data"
+    },
+    {
+      "id": 31,
+      "english": "Who?",
+      "idoma": "ɔ̀ nye",
+      "type": "question_word",
+      "question_type": "who",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma question-word data"
+    },
+    {
+      "id": 32,
+      "english": "Which?",
+      "idoma": "ɔ̀nyaa",
+      "type": "question_word",
+      "question_type": "which",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma question-word data"
+    },
+    {
+      "id": 33,
+      "english": "Whose?",
+      "idoma": "agɔ nye",
+      "type": "question_word",
+      "question_type": "whose",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma question-word data"
+    },
+    {
+      "id": 34,
+      "english": "Whom?",
+      "idoma": "anu",
+      "type": "question_word",
+      "question_type": "whom",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma question-word data"
+    },
+    {
+      "id": 35,
+      "english": "Where did he come from?",
+      "idoma": "ó ŋmíìní?",
+      "type": "question",
+      "question_type": "where",
+      "verified": true,
+      "status": "verified",
+      "source": "UCLA Idoma word list"
+    },
+    {
+      "id": 36,
+      "english": "What are you eating?",
+      "idoma": "ɔ ji na ga lee?",
+      "type": "question",
+      "question_type": "what",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma grammar research"
+    },
+    {
+      "id": 37,
+      "english": "What is your name?",
+      "idoma": "Odi wie iye kwo?",
+      "type": "question",
+      "question_type": "what",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma language-learning source"
+    },
+    {
+      "id": 38,
+      "english": "Are you doing well?",
+      "idoma": "A yo lohi?",
+      "type": "yes_no_question",
+      "question_type": "yes_no",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma language-learning source"
+    },
+    {
+      "id": 39,
+      "english": "Are you OK?",
+      "idoma": "Aa yo ya lohi?",
+      "type": "yes_no_question",
+      "question_type": "yes_no",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma language-learning source"
+    },
+    {
+      "id": 40,
+      "english": "How is your child?",
+      "idoma": "Oyi kwo be?",
+      "type": "question",
+      "question_type": "how",
+      "verified": true,
+      "status": "verified",
+      "source": "Idoma language-learning source"
+    },
+    {
+      "id": 41,
+      "english": "How is your father?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "how",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 42,
+      "english": "How is your mother?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "how",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 43,
+      "english": "Where are you from?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "where",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 44,
+      "english": "Where are you going?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "where",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 45,
+      "english": "Where do you live?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "where",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 46,
+      "english": "When are you coming?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "when",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 47,
+      "english": "Why did you go?",
+      "idoma": null,
+      "type": "question",
+      "question_type": "why",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 48,
+      "english": "Do you understand?",
+      "idoma": null,
+      "type": "yes_no_question",
+      "question_type": "yes_no",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 49,
+      "english": "Do you speak English?",
+      "idoma": null,
+      "type": "yes_no_question",
+      "question_type": "yes_no",
+      "verified": false,
+      "status": "needs_verification"
+    },
+    {
+      "id": 50,
+      "english": "Do you speak Idoma?",
+      "idoma": null,
+      "type": "yes_no_question",
+      "question_type": "yes_no",
+      "verified": false,
+      "status": "needs_verification"
+    }
+  ]
+}
